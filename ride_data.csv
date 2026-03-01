@@ -1,0 +1,67 @@
+source,destination,distance_km,hour,day_of_week,is_weekend,weather_condition,event_nearby,temperature,ride_type,ride_count,predicted_price,distance,price,timestamp
+"Kukatpally, Hyderabad","Gachibowli, Hyderabad",10.89,22,4,0,sunny,yes,34.0,economy,1.0,97.0,,,
+"Dilsukhnagar,Hyderabad","Punjagutta,Hyderabad",13.2,11,0,0,sunny,no,34.0,economy,1.0,114.0,,,
+"Ameerpet, Hyderabad","Gachibowli, Hyderabad",13.25,7,6,1,foggy,yes,30.0,economy,1.0,121.0,,,
+"Hitech City,Hyderabad","Tarnaka,Hyderabad",19.84,20,3,0,sunny,no,35.0,economy,1.0,189.0,,,
+"Ameerpet, Hyderabad","Uppal,Hyderabad",15.62,14,3,0,sunny,no,29.0,economy,1.0,149.0,,,
+"Moosapet, Hyderabad","Secunderabad,Hyderabad",12.33,7,0,0,foggy,yes,34.0,economy,1.0,100.0,,,
+"Punjagutta,Hyderabad","Dilsukhnagar,Hyderabad",13.2,10,5,1,sunny,yes,34.0,economy,1.0,112.0,,,
+"Madhapur,Hyderabad","Prakash Nagar,Hyderabad",10.9,8,1,0,sunny,no,33.0,economy,1.0,125.0,,,
+"Erragadda,Hyderabad","Nampally,Hyderabad",11.17,22,0,0,sunny,yes,32.0,economy,1.0,101.0,,,
+"Yusufguda,Hyderabad","Secunderabad,Hyderabad",10.8,23,1,0,sunny,no,33.0,economy,1.0,90.0,,,
+"Yusufguda,Hyderabad","Secunderabad,Hyderabad",10.8,23,1,0,sunny,no,33.0,economy,2.0,0.0,,,
+"Bharath Nagar,Hyderabad","Secunderabad,Hyderabad",11.38,8,0,0,sunny,yes,33.0,economy,1.0,0.0,,,
+"Bharath Nagar,Hyderabad","Secunderabad,Hyderabad",11.38,8,0,0,sunny,yes,33.0,economy,2.0,0.0,,,
+"Yusufguda,Hyderabad","Secunderabad,Hyderabad",10.8,3,1,0,sunny,no,33.0,economy,1.0,0.0,,,
+"Yusufguda,Hyderabad","Secunderabad,Hyderabad",10.8,11,0,0,sunny,yes,34.0,economy,1.0,0.0,,,
+"Ameerpet,Hyderabad","Secunderabad,Hyderabad",5.59,10,0,0,sunny,no,33.0,economy,1.0,17.29,,,
+"Ameerpet,Hyderabad","Secunderabad,Hyderabad",8.59,10,0,0,sunny,no,33.0,economy,2.0,85.0,,,
+"Parade grounds,Hyderabad","Uppal,Hyderabad",11.21,22,0,0,sunny,no,33.0,premium,1.0,170.0,,,
+"Miyapur,Hyderabad","Sr Nagar,Hyderabad",14.04,15,6,1,rainy,no,28.0,economy,1.0,140.0,,,
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",16.39,7,0,0,sunny,no,20.0,economy,1.0,120.0,,,
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",16.39,7,0,0,sunny,no,20.0,economy,2.0,120.0,,,
+"Ameerpet, Hyderabad","Secunderabad, Hyderabad",8.59,7,0,0,sunny,no,20.0,economy,1.0,120.0,,,
+"Ameerpet, Hyderabad","Secunderabad, Hyderabad",8.59,7,0,0,sunny,no,20.0,economy,2.0,120.0,,,
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",16.39,12,0,0,sunny,no,20.0,economy,1.0,120.0,,,
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",16.39,7,0,0,sunny,no,20.0,economy,3.0,120.0,,,
+"Ameerpet, Hyderabad","kukatpally, Hyderabad",10.65,7,0,0,sunny,no,20.0,economy,1.0,120.0,,,
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",16.39,17,0,0,sunny,no,23.0,economy,1.0,165.0,,,
+"Ameerpet, Hyderabad","kukatpally, Hyderabad",10.65,17,0,0,sunny,no,23.0,economy,1.0,105.0,,,
+"Ameerpet, Hyderabad","bachupally, Hyderabad",16.39,12,0,0,sunny,no,10.0,premium,2.0,245.0,,,
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",16.39,12,0,0,sunny,no,20.0,economy,3.0,165.0,,,
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",,7,1,0,rainy,yes,21.0,premium,,,13.38857798680557,451.4916056437504,2025-04-08T15:50:01.286846
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",,12,1,0,rainy,yes,23.0,premium,,,13.38857798680557,376.2430047031253,2025-04-08T15:53:32.621081
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",,12,1,0,rainy,yes,23.0,premium,,,13.38857798680557,376.2430047031253,2025-04-08T15:55:44.456925
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",,7,0,0,sunny,no,21.0,economy,,,13.38857798680557,220.66293584166684,2025-04-08T15:56:15.692260
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",,12,6,1,sunny,yes,21.0,premium,,,13.38857798680557,360.5662128404952,2025-04-08T15:57:35.381997
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",,12,6,1,sunny,yes,21.0,premium,,,13.38857798680557,360.5662128404952,2025-04-08T16:12:08.322118
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",,7,1,0,sunny,yes,23.0,premium,,,13.38857798680557,376.2430047031253,2025-04-08T16:20:48.543881
+"Ameerpet, Hyderabad","Bachupally, Hyderabad",,17,0,0,sunny,no,23.0,premium,,,13.38857798680557,300.99440376250027,2025-04-08T16:28:53.568510
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,12,1,0,foggy,yes,23.0,economy,,,13.38857798680557,252.8429473185766,2025-04-08T16:44:44.571772
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,12,1,0,foggy,no,21.0,premium,,,13.38857798680557,275.91153678229193,2025-04-08T16:47:25.346405
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,12,0,0,sunny,no,32.0,economy,,,13.38857798680557,202.27435785486128,2025-04-08T16:49:01.120866
+"kukatpally, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,12,0,0,foggy,no,21.0,economy,,,5.855579390079363,119.411373290873,2025-04-08T16:51:40.337248
+"kukatpally, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,17,1,0,sunny,no,23.0,economy,,,5.855579390079363,130.26695268095236,2025-04-08T16:58:31.424805
+"kukatpally, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,12,0,0,sunny,no,21.0,economy,,,5.855579390079363,108.55579390079365,2025-04-08T17:07:18.971128
+"kukatpally, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,12,1,0,sunny,no,21.0,economy,,,5.855579390079363,108.55579390079365,2025-04-08T17:09:22.691441
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,0,0,rainy,no,17.0,economy,,,13.38857798680557,264.7955230100002,2025-04-08T17:12:25.494581
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,12,0,0,sunny,no,21.0,economy,,,13.38857798680557,183.8857798680557,2025-04-08T17:19:05.127255
+"kukatpally, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,0,0,rainy,no,21.0,economy,,,5.855579390079363,156.32034321714283,2025-04-08T17:20:58.396943
+"kukatpally, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,5,1,sunny,no,21.0,premium,,,5.855579390079363,190.2104933746428,2025-04-08T17:22:45.018571
+"kukatpally, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,12,0,0,sunny,no,12.0,economy,,,5.855579390079363,119.411373290873,2025-04-08T17:25:11.847950
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,1,0,sunny,no,21.0,economy,,,13.38857798680557,220.66293584166684,2025-04-08T17:33:34.474632
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,1,0,sunny,no,21.0,economy,,,13.38857798680557,220.66293584166684,2025-04-08T17:34:02.329845
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,1,0,sunny,no,21.0,economy,,,13.38857798680557,220.66293584166684,2025-04-08T17:36:47.744526
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,2,0,sunny,no,21.0,economy,,,13.38857798680557,220.66293584166684,2025-04-08T17:38:27.611807
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,2,0,sunny,no,21.0,economy,,,13.38857798680557,220.66293584166684,2025-04-08T17:39:59.832337
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,0,0,sunny,no,21.0,economy,,,13.38857798680557,220.66293584166684,2025-04-08T17:41:07.312487
+"kukatpally, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,0,0,rainy,no,21.0,premium,,,5.855579390079363,198.48051482571427,2025-04-08T17:42:23.309487
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,0,0,sunny,no,21.0,economy,,,13.38857798680557,220.66293584166684,2025-04-08T18:08:02.869444
+"Ameerpet, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,0,0,sunny,no,21.0,economy,,,13.38857798680557,220.66293584166684,2025-04-08T18:10:53.352599
+"kukatpally, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,0,0,sunny,no,21.0,economy,,,5.855579390079363,130.26695268095236,2025-04-08T18:13:07.481714
+"kukatpally, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,3,0,sunny,no,23.0,economy,,,5.855579390079363,130.26695268095236,2025-04-08T18:18:11.637575
+"Kompally, Hyderabad, Telangana","Bachupally, Hyderabad, Telangana",,7,0,0,sunny,yes,24.0,economy,,,13.218319661451158,273.2747949217674,2025-04-08T18:28:48.701065
+"Yusufguda, Hyderabad, Telangana","Secunderabad, Hyderabad, Telangana",,7,0,0,sunny,yes,24.0,economy,,,7.795211719316051,191.92817578974075,2025-04-08T18:29:34.070992
+"Yusufguda, Hyderabad, Telangana","Secunderabad, Hyderabad, Telangana",,7,1,0,sunny,no,21.0,economy,,,10.79521171931605,189.5425406317926,2025-04-08T18:35:31.720302
+"Moosapet, Hyderabad, Telangana","Uppal, Hyderabad, Telangana",,7,1,0,sunny,no,21.0,economy,,,19.627058936628707,295.5247072395445,2025-04-09T09:48:01.663249
+"Moosapet, Hyderabad, Telangana","Uppal, Hyderabad, Telangana",,7,1,0,sunny,no,21.0,economy,,,19.627058936628707,295.5247072395445,2025-04-09T10:03:54.364537

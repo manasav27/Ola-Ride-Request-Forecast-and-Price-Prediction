@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Predict Ride Fare</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+    <div class="content">
+        <h2>Enter Your Ride Details</h2>
+        <form method="POST" action="{{ url_for('predict') }}">
+            <!-- Example inputs -->
+            <input type="text" name="pickup" placeholder="Pickup Location"><br>
+            <input type="text" name="dropoff" placeholder="Dropoff Location"><br>
+            <input type="number" name="distance" placeholder="Distance (km)"><br>
+            <button type="submit">Predict Fare</button>
+        </form>
+    </div>
+</body>
+</html>

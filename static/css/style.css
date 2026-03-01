@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0f0f0f;
+    color: #f0f0f0;
+    scroll-behavior: smooth;
+}
+
+.hero-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #1a1a1a, #000);
+    text-align: center;
+}
+
+.typewriter-text {
+    font-size: 2.5rem;
+    border-right: 2px solid #00ffcc;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+    animation: typing 4s steps(40, end), blink 0.8s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 28ch }
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+.content {
+    padding: 50px 20px;
+    background-color: #181818;
+    text-align: center;
+}
+
+footer {
+    background-color: #121212;
+    padding: 20px;
+    text-align: center;
+}
+
+footer button {
+    background-color: #00ffcc;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #000;
+    transition: background 0.3s;
+}
+
+footer button:hover {
+    background-color: #00ccaa;
+}
